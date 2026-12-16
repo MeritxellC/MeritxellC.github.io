@@ -49,7 +49,7 @@ The 2026 Mw7 Venezuela Doublet Illuminates Westward Unzipping of a Structurally 
 
 <p>
   <a href="https://essopenarchive.org/doi/full/10.22541/essoar.15014131/v1">
-    <img src="./img/Venezuela_cut.jpg" alt="Northern Venezuela block rotation" style="border: 1px solid #D3D3D3; max-width: 750px; max-height: 225px; width: auto; height: auto; display: block; margin: 5px auto 0px 0px;" />
+    <img src="./img/Venezuela_cut.jpg" alt="Northern Venezuela block rotation" style="border: 1px solid #D3D3D3; max-width: 700px; max-height: 225px; width: auto; height: auto; display: block; margin: 5px auto 0px 0px;" />
   </a>
 </p>
 

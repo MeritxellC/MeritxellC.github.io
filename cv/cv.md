@@ -84,6 +84,7 @@ Spring&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 <p><strong><u>Service</u></strong></p>
 <p>
 <b><i>Professional </i></b> <br>
+
 2025 - 2026 &nbsp;&nbsp;&nbsp;&nbsp;  <b>AGU Tectonophysics Executive Committee Student </b><br>
 2025 - 2026 &nbsp;&nbsp;&nbsp;&nbsp;  <b>AGU Tectonophysics Early Career and OSPA Committee</b><br>
 2025 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <b>AGU Session co-convener</b> (T51B)<br>
@@ -91,6 +92,7 @@ Spring&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 
 <p>
 <b><i>University </i></b> <br>
+
 2025 - 2026 &nbsp;&nbsp;&nbsp;&nbsp;  <b>Student Talk Series Organizer</b>, Columbia University <br>
 2024  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   <b>First-Year Colloquium Organizer</b>, Columbia University<br>
 2017 - 2020 &nbsp;&nbsp;&nbsp;&nbsp;  <b>Physicists from Underrepresented Genders</b>, Carleton College<br>
@@ -98,6 +100,7 @@ Spring&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 
 <p>
 <b><i>Community and Outreach</i></b><br>
+
 2026 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   <b>Metropolitan Detention Center Science Guest Lecturer</b>, Brooklyn, USA <br>
 2026 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <b>Lamont Summer REU Guest Lecturer </b>, Lamont-Doherty Earth Observatory<br>
 2023, 2026 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <b>Open House</b>, Lamont-Doherty Earth Observatory<br>

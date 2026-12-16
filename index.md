@@ -30,13 +30,34 @@ and geology research, such as analyzing [seismic data from the 2018 Kīlauea eru
 
 <h3>Upcoming Events</h3>
 
-- May 2026: <b>Rift and Rifted Margins Webinar</b>, GFZ Postdam (Invited talk)
+- April 2027: <b>Rift Horizons</b>, Vienna, Austria
 
-- Aug. 2026: <b>Structural Geology and Tectonics Forum</b>, MN, USA (Invited talk)
-
-- Oct. 2026: <b>Geological Society of America (GSA) annual meeting</b>, CO, USA 
 
 <br style="line-height:4">
+
+<h3>Recent Preprint</h3>
+
+
+<h4 style="text-align: center;"> <b>
+The 2026 Mw7 Venezuela Doublet Illuminates Westward Unzipping of a Structurally Complex Transform Plate Boundary
+</b> </h4>
+
+<p style="text-align: center;"><b>Colet, M.</b>, Kolawole, F., Seeber, L., Ekström, G., & Audemard, F. A. </p>
+
+<p style="text-align: center;"><i><a href="https://essopenarchive.org/doi/full/10.22541/essoar.15014131/v1">Preprint (December 2026)</a></i></p>
+
+
+<p>
+  <a href="https://essopenarchive.org/doi/full/10.22541/essoar.15014131/v1">
+    <img src="./img/Venezuela_cut.jpg" alt="Northern Venezuela block rotation" style="border: 1px solid #D3D3D3; max-width: 650px; max-height: 225px; width: auto; height: auto; display: block; margin: 5px auto 0px 0px;" />
+  </a>
+</p>
+
+
+
+
+<br style="line-height:4">
+
 
 <h3>Recent Publication</h3>
 
@@ -49,7 +70,7 @@ and geology research, such as analyzing [seismic data from the 2018 Kīlauea eru
 
 <h4> <b> Active Crustal Deformation across a Nucleating Extensional Microplate, D. R. Congo, East Africa </b> </h4>
 
-<p>&nbsp;Colet, M., Kolawole, F., Ajala, R., Delvaux, D., & Nkodia, H. M. D-V. </p>
+<p>&nbsp;<b>Colet, M.</b>, Kolawole, F., Ajala, R., Delvaux, D., & Nkodia, H. M. D-V. </p>
 
 <p><i><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025TC008815?af=R">Published in Tectonics (July 2025)</a></i></p>
 </div>

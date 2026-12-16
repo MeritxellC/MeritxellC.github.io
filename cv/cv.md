@@ -1,10 +1,9 @@
 ---
 layout: default
 ---
-<p>
-<b>Full CV</b>: You can find my full CV in PDF <a href="Meritxell_Colet_CV_PDF.pdf">here</a>.
-</p>
-<p>Last updated: November 2026</p>
+
+<b>Full CV</b>: You can find my full CV in PDF <a href="Meritxell_Colet_CV_PDF.pdf">here</a>. <br>
+<i>(Last updated: November 2026)</i>
 
 <br style="line-height:2">
 
@@ -85,8 +84,8 @@ Spring&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&n
 <p><strong><u>Service</u></strong></p>
 <p>
 <b><i>Professional </i></b> <br>
-2025 - &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   <b>AGU Tectonophysics Executive Committee Student Representative</b><br>
-2025 -  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   <b>AGU Tectonophysics Early Career and OSPA Committee</b><br>
+2025 - 2026 &nbsp;&nbsp;&nbsp;&nbsp;  <b>AGU Tectonophysics Executive Committee Student </b><br>
+2025 - 2026 &nbsp;&nbsp;&nbsp;&nbsp;  <b>AGU Tectonophysics Early Career and OSPA Committee</b><br>
 2025 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <b>AGU Session co-convener</b> (T51B)<br>
 </p>
 

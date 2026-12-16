@@ -3,7 +3,7 @@ layout: default
 ---
 
 <b>Full CV</b>: You can find my full CV in PDF <a href="Meritxell_Colet_CV_PDF.pdf">here</a>. <br>
-<i>(Last updated: November 2026)</i>
+<i>(Last updated: December 2026)</i>
 
 <br style="line-height:2">
 
